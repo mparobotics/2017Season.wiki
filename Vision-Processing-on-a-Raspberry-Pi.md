@@ -41,4 +41,5 @@ Now that you have the pi set up, it is time to begin work on vision processing. 
 Once you feel that your filtering is fairly decent, proceed. Don't spend too much time on this the first time around, it takes some time to get a feel for how grip operates. On top of that, the filtering will be a bit different on the pi itself.
 Go to tools -> generate code, and choose python.  
 
+Take this file, and make note of the class name and the file name. 
 
